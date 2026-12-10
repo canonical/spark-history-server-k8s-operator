@@ -67,4 +67,5 @@ jobs:
     secrets:
       charmhub-token: ${{ secrets.CHARMHUB_TOKEN_EDGE }}
     permissions:
+      actions: read
       contents: write # Needed to create git tags
